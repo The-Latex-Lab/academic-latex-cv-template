@@ -39,7 +39,7 @@ A multi-page academic CV in one `.tex` file, for PhD students, postdocs and facu
 **Add a publication.** Each one is an `\item[]` line, with your own name in bold:
 
 ```latex
-\item[] \textbf{Haddad, L.} and Osei, M. (2024). Title of the paper. \textit{Journal Name}, 9(1), 33-51.
+\item[] \textbf{Doe, J.} and Osei, M. (2024). Title of the paper. \textit{Journal Name}, 9(1), 33-51.
 ```
 
 If your publications are in a `.bib` file, [BibTeX to APA](https://thelatexlab.com/bibtex-to-apa/) writes them out as references you can paste in.
@@ -54,7 +54,7 @@ If your publications are in a `.bib` file, [BibTeX to APA](https://thelatexlab.c
 - Compile it with pdfLaTeX.
 - Long entries and long publication lists continue on the next page.
 - The text in the PDF can be searched and copied, accents included.
-- The person in the example is made up.
+- John Doe and the details in the example are placeholders.
 
 ## More templates
 
